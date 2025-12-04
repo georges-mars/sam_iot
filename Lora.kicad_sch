@@ -1,0 +1,13 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "198d462f-1552-4c9c-992d-298da95bb5f0")
+	(paper "A4")
+	(title_block
+		(title "IoT Motor Board")
+		(date "2025-10-30")
+		(rev "v 1.1")
+	)
+	(lib_symbols)
+)
